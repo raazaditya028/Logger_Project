@@ -1,0 +1,10 @@
+pip install requests beautifulsoup4 pandas numpy matplotlib
+
+TIMESTAMP LOG_TYPE ACTION USER: USER_NAME/ID
+
+
+
+
+ python -m venv venv
+ .\venv\Scripts\activate
+ .\Log_Generator.py
